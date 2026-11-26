@@ -1,5 +1,5 @@
 {
-  "base_digest": "sha256:19a75295054b24d657bd2c9c80ad8db58b5c9f57c58ddb66b32c58683e0cfc16",
+  "base_digest": "sha256:a48e9ff19afa4c44265a269a1852d69a723f83aeedc780fce67b6740d9825165",
   "ffmpeg_revision": "017fb15aab106384b5115a4582b05790c83a74a9",
   "revision": "7448c4ad4e39256c3a810db12fc674ee52147617",
   "upstream_image": "ghcr.io/dispatcharr/dispatcharr:0.34.1@sha256:3716ebb0aba133fe8b3d311505dc49966b7fddff742d9ab710ccd19d04658195",
