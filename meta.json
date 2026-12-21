@@ -1,7 +1,7 @@
 {
   "base_digest": "sha256:8b928a08d52a36a545faaea7e012f2981d9502f370f9adf4bb93c7500013c3de",
-  "ffmpeg_revision": "017fb15aab106384b5115a4582b05790c83a74a9",
-  "revision": "7448c4ad4e39256c3a810db12fc674ee52147617",
-  "upstream_image": "ghcr.io/dispatcharr/dispatcharr:0.34.1@sha256:3716ebb0aba133fe8b3d311505dc49966b7fddff742d9ab710ccd19d04658195",
-  "version": "v0.34.1"
+  "ffmpeg_revision": "47444a80aff3394560dec2ecc6dcdd50fd18acae",
+  "revision": "6e9e7420ae6b6780472b11fd3d7a2a9bf1bdd832",
+  "upstream_image": "ghcr.io/dispatcharr/dispatcharr:0.35.0@sha256:edc4167e5fc344145ca8d5ce6db3d61a399bd8bc637fda0e1e12c60f8dbd9a66",
+  "version": "v0.35.0"
 }
